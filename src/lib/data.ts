@@ -1,0 +1,53 @@
+export const DATA = {
+    name: "João Barradas",
+    role: "Creative Developer",
+    location: "Leiria, Portugal",
+    bio: "I craft engaging digital experiences that live on the web. Specialized in blending visual aesthetics with robust engineering using React and Next.js.",
+    experience: [
+        {
+            id: "vwgs",
+            role: "Lead Developer",
+            company: "VWGS/MAN Innovation and Engineering Hub",
+            dates: "Current",
+            description: "Leading a team of developers building a web app to manage and monitor charging stations for electric vehicles.",
+            stack: ["React", "TypeScript", "Redux", "Jest", "RTK-Query", "Gitlab CI/CD", "AWS CDK"],
+        },
+        {
+            id: "affinity-senior",
+            role: "Senior React Developer",
+            company: "Affinity",
+            dates: "Jun 2021 - Mar 2024",
+            description: "Developed scalable web applications using Next.js and NX monorepo architecture. Implemented comprehensive testing strategies with Jest and Testing Library.",
+            stack: ["React", "TypeScript", "Next.js", "NX", "Jest", "Node.js"],
+        },
+        {
+            id: "datahouse",
+            role: "Senior JavaScript Developer",
+            company: "Datahouse AG",
+            dates: "May 2019 - May 2021",
+            description: "Built complex frontend interfaces with React and GraphQL. Managed state with Redux and Context API.",
+            stack: ["React", "TypeScript", "Next.js", "GraphQL", "Redux"],
+        },
+        {
+            id: "affinity-js",
+            role: "JavaScript Developer",
+            company: "Affinity",
+            dates: "Nov 2018 - Apr 2019",
+            description: "Frontend development using React 15.6, Redux Saga, and React-Router.",
+            stack: ["React", "Redux", "Redux-Saga", "React-Router", "React-Native"],
+        },
+        {
+            id: "gfi",
+            role: "Frontend Developer",
+            company: "Gfi Portugal",
+            dates: "May 2015 - Jul 2017",
+            description: "Worked on projects for Blancheporte.fr and SIRISE using a diverse stack including ReactJS and Java 8.",
+            stack: ["HTML5", "CSS3", "React", "Java 8"],
+        },
+    ],
+    social: {
+        email: "mailto:joao@jbarradas.com",
+        github: "https://github.com/jbarradas",
+        linkedin: "https://linkedin.com/in/joao-barradas",
+    },
+};
